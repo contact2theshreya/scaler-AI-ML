@@ -18,6 +18,15 @@ don't will work in "" but not in ''
 
 <img width="575" height="863" alt="image" src="https://github.com/user-attachments/assets/66548955-0b74-48cc-9458-db138c9d1d0f" />
 
+# Assignments
+
+
+
+
+
+
+
+
 
 
 
