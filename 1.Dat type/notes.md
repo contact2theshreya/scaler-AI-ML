@@ -20,7 +20,12 @@ don't will work in "" but not in ''
 
 # Assignments
 
+<img width="268" height="244" alt="image" src="https://github.com/user-attachments/assets/c0e96fb2-ec9e-461b-b9ab-7432e98239d7" />
 
+<img width="234" height="100" alt="image" src="https://github.com/user-attachments/assets/033b5f3f-c49e-462f-9117-e974affee67f" />
+
+
+<img width="1275" height="520" alt="image" src="https://github.com/user-attachments/assets/02b0d6cb-6f16-46a0-9686-de38737b7492" />
 
 
 
